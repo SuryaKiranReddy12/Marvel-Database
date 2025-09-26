@@ -1,0 +1,19 @@
+#main-comics{
+      border: solid 2px rgb(204, 3, 3);
+      border-radius: 5px;
+      transition: transform 0.5s ease;
+      height: 520px; width: 360px;
+    }
+#main-comics:hover{
+      transform: scale(1.05);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+
+.card{
+    transition: transform 0.5s ease;
+    border-radius: 10px;
+    }
+.card:hover{
+    transform: scale(1.08);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }

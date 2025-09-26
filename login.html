@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="shortcut icon" href="./images/favicon1.avif" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+        ul li:hover{
+            text-decoration: underline;
+        }
+        .login-div{
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            border-radius: 10px;
+        }
+        #login-form{
+            border-radius: 20px;
+            padding-left: 10px;
+            padding-right: 10px;
+            padding-top: 10px;
+            height: 387px;
+            width: 400px;
+        }
+        #name{
+            margin: 10px;
+        }
+        #phone{
+            margin: 10px;
+        }
+        #email{
+            margin: 10px;
+        }
+        h4{
+        margin-bottom: 20px;
+        }
+        #submit-button{
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Header -->
+    <header class="p-3 text-bg-danger"> 
+      <div class="container"> 
+        <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start"> 
+          <a class="navbar-brand" href="marvel">
+            <img src="./images/logo.jpg" alt="Logo" width="100" height="50" class="d-inline-block align-text-top">
+          </a>
+          <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0"> 
+            <li><a href="./index.html" class="nav-link px-2 text-white">Home</a></li> 
+            <li class="nav-item">
+              <a href="./MCU.html" class="nav-link px-2 text-white">MCU</a>
+            </li> 
+            <li><a href="./Actors.html" class="nav-link px-2 text-white">Actors</a></li> 
+            <li><a href="./Comics.html" class="nav-link px-2 text-white">Comics</a></li> 
+            <li><a href="./Creator.html" class="nav-link px-2 text-white">Creator</a></li> 
+          </ul> 
+          <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3" role="search"> 
+            <input type="search" class="form-control form-control-white text-bg-white" placeholder="Search..." aria-label="Search"> 
+          </form> 
+        </div> 
+      </div> 
+    </header>
+    
+<!-- Login Form -->
+<div class="login-div py-4">
+<form action="" id="login-form" class="text-bg-danger">
+    <h4 style="text-decoration: underline;">Login</h4>
+
+    <label for="name">Enter Your Email ID:</label><br>
+    <input type="text" id="email" placeholder="email@gmail.com"><br>
+
+    <label for="name">Enter Your Password:</label><br>
+    <input type="text" id="phone" placeholder="*********"><br>
+
+    <a href="./login.html">
+        <button id="submit-button" type="button" class="btn btn-light me-2">Submit</button><br>
+    </a>
+
+    <p id="para"><a href="./sign-up.html" style="color: white;">Don't have an account? Sign-up</a></p>
+
+
+    <a class="navbar-brand" href="marvel">
+        <img src="./images/logo.jpg" alt="Logo" width="120" height="60" class="d-inline-block align-text-top">
+    </a>
+</form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,305 @@
+    /* Captain America */
+    .card1{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card1:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #cap{
+      border-radius: 5px;
+    }
+    /* Iron Man */
+    .card2{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card2:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #tony{
+      border-radius: 5px;
+    }
+    /* Thor */
+    .card3{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card3:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #thor{
+      border-radius: 5px;
+    }
+    /* Hulk */
+    .card4{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card4:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #bruce{
+      border-radius: 5px;
+    }
+    /* Spidey */
+    .card5{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card5:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #peter{
+      border-radius: 5px;
+    }
+    /* Strange */
+    .card6{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card6:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #stephen{
+      border-radius: 5px;
+    }
+    /* Logan */
+    .card7{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card7:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #logan{
+      border-radius: 5px;
+    }
+    /* Proff X */
+    .card8{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card8:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #xavier{
+      border-radius: 5px;
+    }
+    /* Cyclops */
+    .card9{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card9:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #scott{
+      border-radius: 5px;
+    }
+    /* Jean */
+    .card10{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card10:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #grey{
+      border-radius: 5px;
+    }
+    /* Storm */
+    .card11{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card11:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #ororo{
+      border-radius: 5px;
+    }
+    /* Magneto */
+    .card12{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card12:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #erik{
+      border-radius: 5px;
+    }
+
+    /* Star Lord */
+    .card13{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card13:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #peter-quill{
+      border-radius: 5px;
+    }
+
+    /* Gamora */
+    .card14{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card14:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #gamora{
+      border-radius: 5px;
+    }
+
+    /* Rocket Raccoon */
+    .card15{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card15:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #rocket{
+      border-radius: 5px;
+    }
+
+    /* Groot */
+    .card16{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card16:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #groot{
+      border-radius: 5px;
+    }
+
+    /* Drax the Destroyer */
+    .card17{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card17:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #drax{
+      border-radius: 5px;
+    }
+
+    /* Thanos */
+    .card18{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card18:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #thanos{
+      border-radius: 5px;
+    }
+
+    /* Mr.Fantastic */
+    .card19{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card19:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #reed{
+      border-radius: 5px;
+    }
+
+    /* Invisible Woman */
+    .card20{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card20:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #sue{
+      border-radius: 5px;
+    }
+
+    /* Human Torch */
+    .card21{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card21:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #johnny{
+      border-radius: 5px;
+    }
+
+    /* Thing */
+    .card22{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card22:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #ben{
+      border-radius: 5px;
+    }
+
+    /* Silver Surfer */
+    .card23{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card23:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #norrin{
+      border-radius: 5px;
+    }
+
+    /* Doctor Doom */
+    .card24{
+      transition: transform 0.5s ease;
+      border-radius: 10px;
+    }
+    .card24:hover{
+      transform: scale(1.1);
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+    #victor{
+      border-radius: 5px;
+    }
+
+
+    /* #author{
+      margin: 10px;
+    } */
